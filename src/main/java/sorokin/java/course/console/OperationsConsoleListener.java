@@ -59,5 +59,4 @@ public class OperationsConsoleListener {
         System.out.println("MiniBank started. Type EXIT to stop.");
         consoleInput.printAvailableCommands();
     }
-
 }

@@ -7,7 +7,6 @@ import sorokin.java.course.user.UserService;
 
 @Component
 public class ShowAllUsersCommand implements OperationCommand {
-
     private final UserService userService;
 
     public ShowAllUsersCommand(UserService userService) {

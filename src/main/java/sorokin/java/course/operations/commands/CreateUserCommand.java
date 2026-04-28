@@ -8,7 +8,6 @@ import sorokin.java.course.user.UserService;
 
 @Component
 public class CreateUserCommand implements OperationCommand {
-
     private final UserService userService;
     private final ConsoleInput consoleInput;
 

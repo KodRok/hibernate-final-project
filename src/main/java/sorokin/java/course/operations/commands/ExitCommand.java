@@ -6,7 +6,6 @@ import sorokin.java.course.operations.OperationCommand;
 
 @Component
 public class ExitCommand implements OperationCommand {
-
     @Override
     public void execute() {
         System.out.println("MiniBank stopped.");
