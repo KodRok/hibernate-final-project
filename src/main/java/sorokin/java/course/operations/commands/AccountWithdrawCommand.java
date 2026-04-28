@@ -8,7 +8,6 @@ import sorokin.java.course.operations.OperationCommand;
 
 @Component
 public class AccountWithdrawCommand implements OperationCommand {
-
     private final AccountService accountService;
     private final ConsoleInput consoleInput;
 

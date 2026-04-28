@@ -9,7 +9,6 @@ import java.util.Scanner;
 @Configuration
 @PropertySource("classpath:application.properties")
 public class ApplicationConfiguration {
-
     @Bean
     public Scanner scanner() {
         return new Scanner(System.in);

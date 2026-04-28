@@ -10,7 +10,6 @@ import sorokin.java.course.user.UserService;
 
 @Component
 public class AccountCreateCommand implements OperationCommand {
-
     private final AccountService accountService;
     private final UserService userService;
     private final ConsoleInput consoleInput;
